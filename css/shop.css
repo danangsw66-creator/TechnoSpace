@@ -1,0 +1,241 @@
+/* shop.css - Styles for Keyboard and Mouse shop product grids and detail cards */
+
+.shop-section {
+  padding: 60px 0 100px 0;
+  background-color: var(--bg-primary);
+}
+
+.shop-banner {
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
+  border: 1px solid var(--neon-cyan);
+  box-shadow: var(--glow-cyan);
+  padding: 30px;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  clip-path: polygon(0 0, 98% 0, 100% 15%, 100% 100%, 2% 100%, 0 85%);
+}
+
+.shop-banner-info h1 {
+  font-size: 2rem;
+  color: var(--text-bright);
+}
+
+.shop-banner-info h1 span {
+  color: var(--neon-cyan);
+  text-shadow: var(--glow-cyan);
+}
+
+.shop-banner-info p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.shop-filter-stats {
+  font-family: var(--font-header);
+  font-size: 0.85rem;
+  color: var(--neon-yellow);
+  text-shadow: var(--glow-yellow);
+  background: rgba(255, 230, 0, 0.05);
+  border: 1px dashed var(--neon-yellow);
+  padding: 8px 15px;
+}
+
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.shop-card {
+  background: var(--bg-secondary);
+  border: 1px solid rgba(0, 240, 255, 0.15);
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  clip-path: polygon(0 0, 94% 0, 100% 6%, 100% 100%, 6% 100%, 0 94%);
+}
+
+.shop-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--neon-cyan);
+  box-shadow: var(--glow-cyan);
+}
+
+.shop-card-image {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  position: relative;
+  border-bottom: 2px solid rgba(0, 240, 255, 0.1);
+}
+
+.shop-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.shop-card:hover .shop-card-image img {
+  transform: scale(1.06);
+}
+
+
+.badge-container {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 5;
+}
+
+.shop-badge {
+  font-family: var(--font-header);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  color: var(--text-bright);
+  clip-path: polygon(0 0, 85% 0, 100% 30%, 100% 100%, 15% 100%, 0 70%);
+}
+
+.badge-pink {
+  background: var(--neon-pink);
+  box-shadow: var(--glow-pink);
+}
+
+.badge-cyan {
+  background: var(--neon-cyan);
+  color: var(--bg-primary);
+  box-shadow: var(--glow-cyan);
+}
+
+.badge-yellow {
+  background: var(--neon-yellow);
+  color: var(--bg-primary);
+  box-shadow: var(--glow-yellow);
+}
+
+.shop-card-info {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.shop-card-info h3 {
+  font-size: 1.3rem;
+  color: var(--text-bright);
+  margin-bottom: 8px;
+}
+
+
+.product-specs {
+  background: rgba(19, 21, 41, 0.6);
+  border: 1px solid rgba(138, 141, 190, 0.15);
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.spec-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.spec-item:last-child {
+  margin-bottom: 0;
+}
+
+.spec-label {
+  color: var(--text-muted);
+}
+
+.spec-value {
+  color: var(--text-bright);
+  font-weight: 600;
+}
+
+.product-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.shop-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid rgba(138, 141, 190, 0.1);
+}
+
+.shop-price {
+  font-family: var(--font-header);
+  font-size: 1.4rem;
+  color: var(--neon-yellow);
+  font-weight: 700;
+  text-shadow: var(--glow-yellow);
+}
+
+.buy-btn {
+  background: transparent;
+  border: 1px solid var(--neon-cyan);
+  color: var(--neon-cyan);
+  font-family: var(--font-header);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 8px 18px;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  clip-path: polygon(0 0, 85% 0, 100% 30%, 100% 100%, 15% 100%, 0 70%);
+}
+
+.buy-btn:hover {
+  background: var(--neon-cyan);
+  color: var(--bg-primary);
+  box-shadow: var(--glow-cyan);
+  transform: scale(1.03);
+}
+
+
+@media screen and (max-width: 800px) {
+  .shop-banner {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  
+  .shop-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .shop-card-image {
+    height: 220px;
+  }
+}
+
+/* Screen width below 550px */
+@media screen and (max-width: 550px) {
+  .shop-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .shop-card-image {
+    height: 200px;
+  }
+}

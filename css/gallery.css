@@ -1,0 +1,167 @@
+/* gallery.css - Grid layout for the Hall of Fame community setups */
+
+.gallery-section {
+  padding: 60px 0 100px 0;
+  background-color: var(--bg-primary);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.gallery-card {
+  background: var(--bg-secondary);
+  border: 1px solid rgba(255, 0, 85, 0.15);
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  clip-path: polygon(0 0, 95% 0, 100% 5%, 100% 100%, 5% 100%, 0 95%);
+}
+
+.gallery-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--neon-pink);
+  box-shadow: var(--glow-pink);
+}
+
+.gallery-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-bottom: 2px solid rgba(255, 0, 85, 0.1);
+}
+
+.gallery-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal), filter var(--transition-normal);
+  filter: grayscale(10%) contrast(1.05);
+}
+
+.gallery-card:hover .gallery-image-wrapper img {
+  transform: scale(1.08);
+  filter: grayscale(0%) contrast(1.1);
+}
+
+/* Sci-fi Overlay indicator */
+.gallery-card::before {
+  content: 'REC // ACTIVE';
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-family: var(--font-header);
+  font-size: 0.7rem;
+  color: var(--neon-green);
+  background: rgba(6, 6, 12, 0.8);
+  padding: 4px 10px;
+  border: 1px solid var(--neon-green);
+  z-index: 5;
+  letter-spacing: 1px;
+  animation: blink-recording 1.5s infinite;
+  pointer-events: none;
+}
+
+@keyframes blink-recording {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+.gallery-info {
+  padding: 25px;
+  background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.gallery-title {
+  font-size: 1.25rem;
+  color: var(--text-bright);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.gallery-author {
+  font-family: var(--font-header);
+  font-size: 0.8rem;
+  color: var(--neon-cyan);
+  background: rgba(0, 240, 255, 0.08);
+  padding: 2px 8px;
+  border: 1px solid rgba(0, 240, 255, 0.3);
+}
+
+.gallery-desc {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.gallery-meta {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-header);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  padding-top: 15px;
+  border-top: 1px dashed rgba(138, 141, 190, 0.15);
+}
+
+.gallery-likes {
+  color: var(--neon-pink);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.gallery-likes:hover {
+  text-shadow: var(--glow-pink);
+  transform: scale(1.05);
+}
+
+.gallery-spec {
+  color: var(--neon-yellow);
+}
+
+/* Responsiveness: Screen width below 800px */
+@media screen and (max-width: 800px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .gallery-image-wrapper {
+    height: 220px;
+  }
+}
+
+/* Screen width below 550px */
+@media screen and (max-width: 550px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .gallery-image-wrapper {
+    height: 200px;
+  }
+}

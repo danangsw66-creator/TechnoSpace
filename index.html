@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechnoSpace - Cyberpunk-themed premium e-commerce store offering mechanical keyboards, gaming mice, and cutting-edge gaming gear.">
+  <title>TechnoSpace | Cyberpunk Gaming Gear Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="brand-logo">TECHNO<span>SPACE</span></a>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html" class="active" id="nav-home">Home</a></li>
+          <li><a href="gallery.html" id="nav-gallery">Gallery</a></li>
+          <li class="dropdown">
+            <a href="#" id="nav-shop-dropdown">Shop</a>
+            <ul class="dropdown-menu" id="dropdown-menu-list">
+              <li><a href="keyboards.html" id="nav-keyboards">Keyboards</a></li>
+              <li><a href="mouse.html" id="nav-mouse">Mouse</a></li>
+            </ul>
+          </li>
+          <li><a href="register.html" id="nav-register">Register</a></li>
+        </ul>
+      </nav>
+      <button class="cta-nav" id="cta-nav-btn" onclick="location.href='register.html'">JOIN GRID</button>
+    </div>
+  </header>
+
+  <main>
+    
+    
+    <section class="hero-slider" id="hero-slider-section">
+      <div class="slider-container" id="slider-slides-container">
+        
+        
+        <div class="slide active" id="slide-1">
+          <img src="assets/key1.png" alt="Futuristic Cyberpunk Gaming Gear Setup">
+          <div class="slide-content">
+            <h2>GEAR UP FOR THE <span>NEXT GEN</span></h2>
+            <p>Deploy cutting-edge gaming equipment. Level up your gaming latency, response time, and ergonomics with state-of-the-art cyberpunk systems.</p>
+            <a href="keyboards.html" class="slide-btn" id="slide-btn-1">Initialize Shop</a>
+          </div>
+        </div>
+
+        
+        <div class="slide" id="slide-2">
+          <img src="assets/key2.png" alt="Holographic Mechanical Keyboard Setup">
+          <div class="slide-content">
+            <h2>HOLOGRAPHIC <span>MECHANICAL</span></h2>
+            <p>Experience precise tactile feedback. Explore our custom 65%, Compact, and Full Size mechanical setups engineered with hot-swappable switches.</p>
+            <a href="keyboards.html" class="slide-btn" id="slide-btn-2">View Keyboards</a>
+          </div>
+        </div>
+
+        
+        <div class="slide" id="slide-3">
+          <img src="assets/mouse1.png" alt="Cyberpunk RGB Wired/Wireless Mouse">
+          <div class="slide-content">
+            <h2>ULTRA LIGHT <span>CYBER MOUSE</span></h2>
+            <p>Zero drag. Perfect tracking. Gear up with wireless or wired gaming mouse designed to provide up to 26,000 DPI sensitivity and custom macro control.</p>
+            <a href="mouse.html" class="slide-btn" id="slide-btn-3">View Mouse</a>
+          </div>
+        </div>
+
+      </div>
+
+      
+      <button class="slider-arrow prev-arrow" id="slider-prev-btn" aria-label="Previous Slide">◀</button>
+      <button class="slider-arrow next-arrow" id="slider-next-btn" aria-label="Next Slide">▶</button>
+
+      
+      <div class="slider-dots" id="slider-indicator-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    
+    <section class="best-sellers" id="best-sellers-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <h2>BEST <span>SELLERS</span></h2>
+          <p>Top Cybernetic Hardware Demanded by Elite Operators</p>
+        </div>
+
+        <div class="products-grid" id="best-sellers-grid">
+          
+          
+          <article class="product-card" id="best-product-1">
+            <span class="product-badge">HOT</span>
+            <div class="product-image">
+              <img src="assets/key1.png" alt="CyberStorm K-65 Mechanical Keyboard">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Mechanical Keyboard</span>
+              <h3 class="product-title">CyberStorm K-65</h3>
+              <div class="product-price-row">
+                <span class="price">$149.00</span>
+                <button class="add-to-cart-btn" id="add-to-cart-kb1" title="Add to Cart">🛒</button>
+              </div>
+            </div>
+          </article>
+
+          
+          <article class="product-card" id="best-product-2">
+            <span class="product-badge">BEST SELLER</span>
+            <div class="product-image">
+              <img src="assets/mouse1.png" alt="AeroGrid M-Wireless Mouse">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Gaming Mouse</span>
+              <h3 class="product-title">AeroGrid M-Wireless</h3>
+              <div class="product-price-row">
+                <span class="price">$99.00</span>
+                <button class="add-to-cart-btn" id="add-to-cart-mouse1" title="Add to Cart">🛒</button>
+              </div>
+            </div>
+          </article>
+
+         
+          <article class="product-card" id="best-product-3">
+            <span class="product-badge">NEW</span>
+            <div class="product-image">
+              <img src="assets/key2.png" alt="Neon Grid Compact Keyboard">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Mechanical Keyboard</span>
+              <h3 class="product-title">Neon Grid Compact</h3>
+              <div class="product-price-row">
+                <span class="price">$129.00</span>
+                <button class="add-to-cart-btn" id="add-to-cart-kb2" title="Add to Cart">🛒</button>
+              </div>
+            </div>
+          </article>
+
+        
+          <article class="product-card" id="best-product-4">
+            <span class="product-badge">BEST SELLER</span>
+            <div class="product-image">
+              <img src="assets/mouse2.png" alt="Xenon Glide Mouse">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Gaming Mouse</span>
+              <h3 class="product-title">Xenon Glide RGB</h3>
+              <div class="product-price-row">
+                <span class="price">$79.00</span>
+                <button class="add-to-cart-btn" id="add-to-cart-mouse2" title="Add to Cart">🛒</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer>
+    <div class="container footer-content" id="footer-section-content">
+      
+      <div class="footer-brand" id="footer-brand-info">
+        <h3>TECHNO<span>SPACE</span></h3>
+        <p>Providing the ultimate mechanical keyboard and gaming peripheral configurations for hackers, coders, and competitive operators worldwide since 2099.</p>
+      </div>
+
+      <div class="footer-links" id="footer-navigation-links">
+        <h4>LINK GRID</h4>
+        <ul>
+          <li><a href="index.html">Home System</a></li>
+          <li><a href="gallery.html">Hall of Fame</a></li>
+          <li><a href="keyboards.html">Shop Keyboards</a></li>
+          <li><a href="mouse.html">Shop Mouse</a></li>
+          <li><a href="register.html">Database Register</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social" id="footer-social-media">
+        <h4>CONNECT TERMINAL</h4>
+        <div class="footer-social-icons">
+          <a href="#" class="social-icon" id="soc-discord">DIS</a>
+          <a href="#" class="social-icon" id="soc-twitter">TW</a>
+          <a href="#" class="social-icon" id="soc-instagram">IG</a>
+          <a href="#" class="social-icon" id="soc-youtube">YT</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom" id="footer-bottom-info">
+      <p>&copy; 2099 TechnoSpace Industries. All systems operational.</p>
+      <div class="footer-decals">
+        <span>[ SYSTEM ACTIVE ]</span>
+        <span>[ CRYPTO SAFE ]</span>
+      </div>
+    </div>
+  </footer>
+
+  
+  <script src="js/jquery-3.6.0.min.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register an account at TechnoSpace to join the grid, save configurations, and order gaming gear.">
+  <title>Operator Registration | TechnoSpace</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="brand-logo">TECHNO<span>SPACE</span></a>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html" id="nav-home">Home</a></li>
+          <li><a href="gallery.html" id="nav-gallery">Gallery</a></li>
+          <li class="dropdown">
+            <a href="#" id="nav-shop-dropdown">Shop</a>
+            <ul class="dropdown-menu" id="dropdown-menu-list">
+              <li><a href="keyboards.html" id="nav-keyboards">Keyboards</a></li>
+              <li><a href="mouse.html" id="nav-mouse">Mouse</a></li>
+            </ul>
+          </li>
+          <li><a href="register.html" class="active" id="nav-register">Register</a></li>
+        </ul>
+      </nav>
+      <button class="cta-nav" id="cta-nav-btn" onclick="location.href='register.html'">JOIN GRID</button>
+    </div>
+  </header>
+
+  <main>
+    
+  
+    <section class="register-section" id="registration-form-section">
+      
+      <div class="register-card" id="registration-card-wrapper">
+        <h2>GRID <span>REGISTRATION</span></h2>
+        <p class="register-subtitle">Identify yourself to join the database</p>
+
+       
+        <form id="registerForm" novalidate>
+          
+        
+          <div class="form-group" id="group-fullname">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" class="form-control" placeholder="Operator Name (Min. 5 chars)" autocomplete="name">
+            <div class="error-msg" id="error-fullname">Full Name is invalid.</div>
+          </div>
+
+       
+          <div class="form-group" id="group-email">
+            <label for="email">Email Address</label>
+            <input type="text" id="email" class="form-control" placeholder="operator@domain.com" autocomplete="email">
+            <div class="error-msg" id="error-email">Email address is invalid.</div>
+          </div>
+
+        
+          <div class="form-group" id="group-password">
+            <label for="password">Security Password</label>
+            <input type="password" id="password" class="form-control" placeholder="Min. 8 chars, 1 uppercase, 1 digit" autocomplete="new-password">
+            <div class="error-msg" id="error-password">Password is invalid.</div>
+          </div>
+
+      
+          <div class="form-group" id="group-gender">
+            <label>Gender Identification</label>
+            <div class="radio-group" id="gender-radio-options">
+              <label class="radio-container">
+                Male
+                <input type="radio" name="gender" value="Male" id="gender-male">
+                <span class="checkmark"></span>
+              </label>
+              <label class="radio-container">
+                Female
+                <input type="radio" name="gender" value="Female" id="gender-female">
+                <span class="checkmark"></span>
+              </label>
+              <label class="radio-container">
+                Other / Classified
+                <input type="radio" name="gender" value="Other" id="gender-other">
+                <span class="checkmark"></span>
+              </label>
+            </div>
+            <div class="error-msg" id="error-gender">Gender selection is required.</div>
+          </div>
+
+        
+          <div class="form-group" id="group-dob">
+            <label>Date of Birth</label>
+            <div class="form-select-group" id="dob-dropdowns">
+              
+      
+              <select id="dob-day" class="form-select" title="Day">
+                <option value="">DD</option>
+             
+                <option value="1">01</option><option value="2">02</option><option value="3">03</option>
+                <option value="4">04</option><option value="5">05</option><option value="6">06</option>
+                <option value="7">07</option><option value="8">08</option><option value="9">09</option>
+                <option value="10">10</option><option value="11">11</option><option value="12">12</option>
+                <option value="13">13</option><option value="14">14</option><option value="15">15</option>
+                <option value="16">16</option><option value="17">17</option><option value="18">18</option>
+                <option value="19">19</option><option value="20">20</option><option value="21">21</option>
+                <option value="22">22</option><option value="23">23</option><option value="24">24</option>
+                <option value="25">25</option><option value="26">26</option><option value="27">27</option>
+                <option value="28">28</option><option value="29">29</option><option value="30">30</option>
+                <option value="31">31</option>
+              </select>
+
+         
+              <select id="dob-month" class="form-select" title="Month">
+                <option value="">MM</option>
+                <option value="1">Jan (01)</option>
+                <option value="2">Feb (02)</option>
+                <option value="3">Mar (03)</option>
+                <option value="4">Apr (04)</option>
+                <option value="5">May (05)</option>
+                <option value="6">Jun (06)</option>
+                <option value="7">Jul (07)</option>
+                <option value="8">Aug (08)</option>
+                <option value="9">Sep (09)</option>
+                <option value="10">Oct (10)</option>
+                <option value="11">Nov (11)</option>
+                <option value="12">Dec (12)</option>
+              </select>
+
+             
+              <select id="dob-year" class="form-select" title="Year">
+                <option value="">YYYY</option>
+             
+                <option value="2026">2026</option><option value="2025">2025</option>
+                <option value="2024">2024</option><option value="2023">2023</option>
+                <option value="2022">2022</option><option value="2021">2021</option>
+                <option value="2020">2020</option><option value="2019">2019</option>
+                <option value="2018">2018</option><option value="2017">2017</option>
+                <option value="2016">2016</option><option value="2015">2015</option>
+                <option value="2014">2014</option><option value="2013">2013</option>
+                <option value="2012">2012</option><option value="2011">2011</option>
+                <option value="2010">2010</option><option value="2009">2009</option>
+                <option value="2008">2008</option><option value="2007">2007</option>
+                <option value="2006">2006</option><option value="2005">2005</option>
+                <option value="2004">2004</option><option value="2003">2003</option>
+                <option value="2002">2002</option><option value="2001">2001</option>
+                <option value="2000">2000</option><option value="1999">1999</option>
+                <option value="1998">1998</option><option value="1997">1997</option>
+                <option value="1996">1996</option><option value="1995">1995</option>
+                <option value="1994">1994</option><option value="1993">1993</option>
+                <option value="1992">1992</option><option value="1991">1991</option>
+                <option value="1990">1990</option><option value="1989">1989</option>
+                <option value="1988">1988</option><option value="1987">1987</option>
+                <option value="1986">1986</option><option value="1985">1985</option>
+                <option value="1984">1984</option><option value="1983">1983</option>
+                <option value="1982">1982</option><option value="1981">1981</option>
+                <option value="1980">1980</option><option value="1979">1979</option>
+                <option value="1978">1978</option><option value="1977">1977</option>
+                <option value="1976">1976</option><option value="1975">1975</option>
+                <option value="1974">1974</option><option value="1973">1973</option>
+                <option value="1972">1972</option><option value="1971">1971</option>
+                <option value="1970">1970</option><option value="1960">1960</option>
+                <option value="1950">1950</option>
+              </select>
+
+            </div>
+            <div class="error-msg" id="error-dob">Date of Birth is invalid.</div>
+          </div>
+
+         
+          <button type="submit" class="submit-btn" id="submit-register-btn">AUTHORIZE REGISTER</button>
+
+        </form>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-content" id="footer-section-content">
+      
+      <div class="footer-brand" id="footer-brand-info">
+        <h3>TECHNO<span>SPACE</span></h3>
+        <p>Providing the ultimate mechanical keyboard and gaming peripheral configurations for hackers, coders, and competitive operators worldwide since 2099.</p>
+      </div>
+
+      <div class="footer-links" id="footer-navigation-links">
+        <h4>LINK GRID</h4>
+        <ul>
+          <li><a href="index.html">Home System</a></li>
+          <li><a href="gallery.html">Hall of Fame</a></li>
+          <li><a href="keyboards.html">Shop Keyboards</a></li>
+          <li><a href="mouse.html">Shop Mouse</a></li>
+          <li><a href="register.html">Database Register</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social" id="footer-social-media">
+        <h4>CONNECT TERMINAL</h4>
+        <div class="footer-social-icons">
+          <a href="#" class="social-icon" id="soc-discord">DIS</a>
+          <a href="#" class="social-icon" id="soc-twitter">TW</a>
+          <a href="#" class="social-icon" id="soc-instagram">IG</a>
+          <a href="#" class="social-icon" id="soc-youtube">YT</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom" id="footer-bottom-info">
+      <p>&copy; 2099 TechnoSpace Industries. All systems operational.</p>
+      <div class="footer-decals">
+        <span>[ SYSTEM ACTIVE ]</span>
+        <span>[ CRYPTO SAFE ]</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/validation.js"></script>
+</body>
+</html>
